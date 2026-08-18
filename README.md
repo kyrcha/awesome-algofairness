@@ -42,6 +42,7 @@
 * [Aequitas](https://dsapp.uchicago.edu/projects/aequitas/)
 * [AuditAI](https://github.com/pymetrics/audit-ai)
 * [What If Tool](https://github.com/tensorflow/tensorboard/tree/master/tensorboard/plugins/interactive_inference)
+* [Fair Code](https://github.com/yakew7/Fair-Code)
 
 ## Datasets
 
